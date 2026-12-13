@@ -2,7 +2,7 @@
 
 ## Repository
 
-_To be added._
+https://github.com/Sahanaa-Chippa5/ridgeline-quote-desk
 
 ## How to Run
 
