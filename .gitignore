@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Submission zip written by check_submission.py
+ridgeline-quote-desk.zip
+ridgeline-quote-desk.zip.tmp
+
+# NOTE: CLAUDE.md, .chat-history/, outputs/ and evaluation/ must stay tracked.
