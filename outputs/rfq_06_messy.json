@@ -1,0 +1,96 @@
+{
+  "rfq_id": "rfq_06_messy",
+  "customer_id": "C1008",
+  "customer_name": "Granite Peak Mining",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)",
+      "quantity": 300,
+      "unit": null,
+      "ridgeline_part_number": "RL142504",
+      "match_method": "description",
+      "confidence": 0.764,
+      "needs_review": true,
+      "flags": [
+        "unit_ambiguous",
+        "low_confidence"
+      ],
+      "note": "Customer remark: we usually get boxes. Quantity unit unclear: the number may be pieces or packages; confirm with the customer. Assumed from catalog (not written): pitch=16. Description match to \"Hex cap screw 3/8-16 x 1-1/2 in, grade 5, zinc plated, box of 100\" (spec coverage 0.75, fuzzy 0.92)."
+    },
+    {
+      "line": 2,
+      "as_written": "nitrile gloves L - a few boxes",
+      "quantity": null,
+      "unit": "BX",
+      "ridgeline_part_number": "RL153354",
+      "match_method": "description",
+      "confidence": 0.807,
+      "needs_review": true,
+      "flags": [
+        "quantity_unspecified",
+        "low_confidence"
+      ],
+      "note": "Request does not say which glove type; glove_disposable chosen from specs/unit (BX). Description match to \"Disposable nitrile gloves, 5 mil, powder-free, size L, box of 100\" (spec coverage 1.00, fuzzy 1.00)."
+    },
+    {
+      "line": 3,
+      "as_written": "NF-778812 x 4 (whatever you have thats equivalent)",
+      "quantity": 4,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "no_catalog_match",
+        "unknown_competitor_part"
+      ],
+      "note": "Customer remark: whatever you have thats equivalent. Competitor part NF-778812 is not in cross_reference.csv. No catalog product family recognised in the request."
+    },
+    {
+      "line": 4,
+      "as_written": "6205 bearings sealed qty 24",
+      "quantity": 24,
+      "unit": null,
+      "ridgeline_part_number": "RL104165",
+      "match_method": "description",
+      "confidence": 0.88,
+      "needs_review": true,
+      "flags": [
+        "low_confidence"
+      ],
+      "note": "\"sealed\" interpreted as 2RS (rubber sealed both sides). Description match to \"Deep groove ball bearing 6205-2RS, rubber sealed both sides\" (spec coverage 1.00, fuzzy 0.85)."
+    },
+    {
+      "line": 5,
+      "as_written": "forklift tires 18x7-8 x4",
+      "quantity": 4,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "no_catalog_match"
+      ],
+      "note": "No catalog product family recognised in the request."
+    },
+    {
+      "line": 6,
+      "as_written": "o-rings 214 buna",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": "RL165909",
+      "match_method": "description",
+      "confidence": 0.885,
+      "needs_review": true,
+      "flags": [
+        "missing_quantity",
+        "low_confidence"
+      ],
+      "note": "Description match to \"O-ring AS568-214, Buna-N 70A, pack of 25\" (spec coverage 1.00, fuzzy 0.87)."
+    }
+  ],
+  "non_item_rows": []
+}

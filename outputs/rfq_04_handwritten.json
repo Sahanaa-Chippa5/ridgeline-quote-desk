@@ -1,0 +1,22 @@
+{
+  "rfq_id": "rfq_04_handwritten",
+  "customer_id": null,
+  "customer_name": null,
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "Handwritten request list (rfq_04_handwritten.png); not transcribed",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "stub"
+      ],
+      "note": "Stub: this RFQ is a photo of a handwritten list. The pipeline is local and deterministic with no OCR, so a person must transcribe it before quoting."
+    }
+  ],
+  "non_item_rows": []
+}

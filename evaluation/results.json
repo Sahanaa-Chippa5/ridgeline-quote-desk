@@ -1,0 +1,417 @@
+{
+  "threshold": 0.9,
+  "extraction_accuracy": 0.9474,
+  "match_precision": 1.0,
+  "match_recall": 1.0,
+  "additional_metrics": {
+    "generated_utc": "2026-12-13T20:31:08Z",
+    "labelled_rfqs": [
+      "rfq_01_email",
+      "rfq_02_clearwater",
+      "rfq_03_tricounty"
+    ],
+    "top_level_note": "match_precision and match_recall are candidate-level (every proposed part number). Threshold-qualified (auto-accept) metrics are under thresholds.",
+    "selected_threshold": {
+      "value": 0.9,
+      "reason": "0.90: fewest incorrect auto-accepted matches (0) among 0.70, 0.80, 0.90, then lowest review coverage (0.3158); ties go to the higher threshold.",
+      "metrics": {
+        "auto_accepted": 13,
+        "auto_accepted_correct": 13,
+        "incorrect_high_confidence_matches": 0,
+        "sent_to_review": 6,
+        "qualified_precision": 1.0,
+        "qualified_recall": 0.7647,
+        "review_coverage": 0.3158,
+        "error_catch_rate": null
+      }
+    },
+    "pipeline_threshold_matches_selected": true,
+    "documents": 3,
+    "expected_lines": 19,
+    "predicted_lines": 19,
+    "missing_lines": 0,
+    "extra_lines": 0,
+    "extraction_accuracy": 0.9474,
+    "customer_id_accuracy": 1.0,
+    "match_method_agreement": 1.0,
+    "candidate_counts": {
+      "correct_match": 17,
+      "incorrect_match": 0,
+      "missed_match": 0,
+      "correct_abstention": 2
+    },
+    "expected_with_part": 17,
+    "candidate_precision": 1.0,
+    "candidate_recall": 1.0,
+    "thresholds": {
+      "0.70": {
+        "auto_accepted": 13,
+        "auto_accepted_correct": 13,
+        "incorrect_high_confidence_matches": 0,
+        "sent_to_review": 6,
+        "qualified_precision": 1.0,
+        "qualified_recall": 0.7647,
+        "review_coverage": 0.3158,
+        "error_catch_rate": null
+      },
+      "0.80": {
+        "auto_accepted": 13,
+        "auto_accepted_correct": 13,
+        "incorrect_high_confidence_matches": 0,
+        "sent_to_review": 6,
+        "qualified_precision": 1.0,
+        "qualified_recall": 0.7647,
+        "review_coverage": 0.3158,
+        "error_catch_rate": null
+      },
+      "0.90": {
+        "auto_accepted": 13,
+        "auto_accepted_correct": 13,
+        "incorrect_high_confidence_matches": 0,
+        "sent_to_review": 6,
+        "qualified_precision": 1.0,
+        "qualified_recall": 0.7647,
+        "review_coverage": 0.3158,
+        "error_catch_rate": null
+      }
+    },
+    "per_document": [
+      {
+        "rfq_id": "rfq_01_email",
+        "expected_lines": 5,
+        "predicted_lines": 5,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "extraction_correct_fields": 13,
+        "extraction_total_fields": 15,
+        "customer_id_correct": true,
+        "match_method_agree": 5,
+        "match_method_total": 5,
+        "candidate": {
+          "correct_match": 4,
+          "incorrect_match": 0,
+          "missed_match": 0,
+          "correct_abstention": 1
+        },
+        "expected_with_part": 4,
+        "details": [
+          {
+            "expected_line": 1,
+            "predicted_line": 1,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL171482",
+            "predicted_part": "RL171482",
+            "confidence": 0.95,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 2,
+            "predicted_line": 2,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": false
+            },
+            "expected_part": "RL112676",
+            "predicted_part": "RL112676",
+            "confidence": 0.925,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 3,
+            "predicted_line": 3,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": false
+            },
+            "expected_part": "RL159429",
+            "predicted_part": "RL159429",
+            "confidence": 0.99,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 4,
+            "predicted_line": 4,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL165435",
+            "predicted_part": "RL165435",
+            "confidence": 0.95,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 5,
+            "predicted_line": 5,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": null,
+            "predicted_part": null,
+            "confidence": null,
+            "outcome": "correct_abstention"
+          }
+        ]
+      },
+      {
+        "rfq_id": "rfq_02_clearwater",
+        "expected_lines": 6,
+        "predicted_lines": 6,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "extraction_correct_fields": 18,
+        "extraction_total_fields": 18,
+        "customer_id_correct": true,
+        "match_method_agree": 6,
+        "match_method_total": 6,
+        "candidate": {
+          "correct_match": 6,
+          "incorrect_match": 0,
+          "missed_match": 0,
+          "correct_abstention": 0
+        },
+        "expected_with_part": 6,
+        "details": [
+          {
+            "expected_line": 1,
+            "predicted_line": 1,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL178907",
+            "predicted_part": "RL178907",
+            "confidence": 0.97,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 2,
+            "predicted_line": 2,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL125203",
+            "predicted_part": "RL125203",
+            "confidence": 0.97,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 3,
+            "predicted_line": 3,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL120374",
+            "predicted_part": "RL120374",
+            "confidence": 0.75,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 4,
+            "predicted_line": 4,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL194646",
+            "predicted_part": "RL194646",
+            "confidence": 0.95,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 5,
+            "predicted_line": 5,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL131850",
+            "predicted_part": "RL131850",
+            "confidence": 0.97,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 6,
+            "predicted_line": 6,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL185180",
+            "predicted_part": "RL185180",
+            "confidence": 0.97,
+            "outcome": "correct_match"
+          }
+        ]
+      },
+      {
+        "rfq_id": "rfq_03_tricounty",
+        "expected_lines": 8,
+        "predicted_lines": 8,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "extraction_correct_fields": 23,
+        "extraction_total_fields": 24,
+        "customer_id_correct": true,
+        "match_method_agree": 8,
+        "match_method_total": 8,
+        "candidate": {
+          "correct_match": 7,
+          "incorrect_match": 0,
+          "missed_match": 0,
+          "correct_abstention": 1
+        },
+        "expected_with_part": 7,
+        "details": [
+          {
+            "expected_line": 1,
+            "predicted_line": 1,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL134741",
+            "predicted_part": "RL134741",
+            "confidence": 0.97,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 2,
+            "predicted_line": 2,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL179507",
+            "predicted_part": "RL179507",
+            "confidence": 0.97,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 3,
+            "predicted_line": 3,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL172063",
+            "predicted_part": "RL172063",
+            "confidence": 0.95,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 4,
+            "predicted_line": 4,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL118373",
+            "predicted_part": "RL118373",
+            "confidence": 0.97,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 5,
+            "predicted_line": 5,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL124050",
+            "predicted_part": "RL124050",
+            "confidence": 0.85,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 6,
+            "predicted_line": 6,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": false
+            },
+            "expected_part": "RL107944",
+            "predicted_part": "RL107944",
+            "confidence": 0.97,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 7,
+            "predicted_line": 7,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": "RL149009",
+            "predicted_part": "RL149009",
+            "confidence": 0.97,
+            "outcome": "correct_match"
+          },
+          {
+            "expected_line": 8,
+            "predicted_line": 8,
+            "align_score": 100.0,
+            "fields": {
+              "identity": true,
+              "quantity": true,
+              "unit": true
+            },
+            "expected_part": null,
+            "predicted_part": null,
+            "confidence": null,
+            "outcome": "correct_abstention"
+          }
+        ]
+      }
+    ],
+    "undefined_metrics": [
+      "thresholds.0.70.error_catch_rate",
+      "thresholds.0.80.error_catch_rate",
+      "thresholds.0.90.error_catch_rate"
+    ],
+    "problems": [],
+    "definitions": "See the module docstring of evaluation/evaluate.py."
+  }
+}
